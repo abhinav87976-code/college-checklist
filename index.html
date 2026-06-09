@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Hostel Packing Checklist</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header>
+      <h1>Hostel Packing Checklist</h1>
+      <p>Pack smart, stay organized!</p>
+      <hr />
+    </header>
+
+    <button id="themeBtn" onclick="toggleTheme()">🌙 Dark Mode</button>
+    <button id="clearBtn" onclick="clearChecklist()">Untick All</button>
+    <h3 id="progressText">0 / 0 Completed</h3>
+    <div id="progressContainer">
+      <div id="progressBar"></div>
+    </div>
+
+    <input type="text" id="searchBox" placeholder="🔍 Search item..." />
+    <main>
+      <div id="checklist"></div>
+    </main>
+
+    <footer>
+      <hr />
+      <p>Made by Abhishek with love and effort!</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
